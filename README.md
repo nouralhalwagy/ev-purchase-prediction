@@ -2,7 +2,7 @@
 
 My solution to the Kaggle competition [Playground Series – Season 6, Episode 9](https://www.kaggle.com/competitions/playground-series-s6e9). The task is to predict whether a person will buy an electric vehicle (`Will_Buy_EV`) from demographic, commuting and charging-infrastructure features. Submissions are scored by **ROC-AUC**.
 
-📓 **Notebook:** [`notebooks/ev-purchase-prediction.ipynb`](notebooks/ev-purchase-prediction.ipynb) · [View on Kaggle](https://www.kaggle.com/code/nouralhalwagy/electricvehcilepurch-competition-t1)
+ **Notebook:** [`notebooks/ev-purchase-prediction.ipynb`](notebooks/ev-purchase-prediction.ipynb) · [View on Kaggle](https://www.kaggle.com/code/nouralhalwagy/electricvehcilepurch-competition-t1)
 
 ## Results
 
